@@ -224,7 +224,7 @@ export default async function DashboardPage() {
         <p className="mt-1 text-xs text-slate-500">
           Developed by{" "}
           <Link
-            href="https://www.linkedin.com/in/rakib-uddin-r8/"
+            href="https://rakib08.github.io/"
             target="_blank"
             rel="noopener noreferrer"
             className="font-semibold text-[#10243a] transition-colors hover:text-[#c49a45] hover:underline"
